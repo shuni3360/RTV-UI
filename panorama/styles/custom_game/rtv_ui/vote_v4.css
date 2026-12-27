@@ -1,0 +1,53 @@
+/* Above KZ movement (1) and the map browser (10). */
+.root { width: 100%; height: 100%; z-index: 20; }
+.vote {
+    horizontal-align: right;
+    vertical-align: bottom;
+    margin-right: 32px;
+    margin-bottom: 100px;
+    width: 460px;
+    padding: 24px;
+    flow-children: down;
+    background-color: #121b27ff;
+    border-left: 3px solid #ffd1e3;
+    border-radius: 6px;
+}
+Label { font-family: Stratum2, Noto Sans CJK TC, Microsoft JhengHei, Microsoft YaHei, Noto Sans; color: #f4f7fb; }
+.title { font-size: 28px; font-weight: bold; letter-spacing: 2px; color: #ffd1e3; }
+.status { font-size: 20px; margin-top: 8px; }
+.choices { width: 100%; flow-children: down; margin-top: 16px; margin-bottom: 12px; }
+.choice { width: 100%; font-size: 20px; padding: 8px 0px; text-overflow: shrink; }
+.choice.selected {
+    color: #ffd1e3;
+    background-color: #304052; border-left: 3px solid #ffd1e3;
+}
+.hint { font-size: 15px; color: #b0bdcb; }
+
+.choice.split { flow-children: right; }
+.choice.split .map-choice { width: fill-parent-flow(1); text-overflow: ellipsis; }
+.choice.split .count { width: 78px; text-align: right; }
+.choice.split.selected Label { color: #ffd1e3; }
+
+.tier-tag { font-size: 20px; margin-right: 6px; }
+.choice.split.selected Label.tier-tag1 { color: #70c970; }
+Label.tier-tag1 { color: #70c970; }
+.choice.split.selected Label.tier-tag2 { color: #32ba32; }
+Label.tier-tag2 { color: #32ba32; }
+.choice.split.selected Label.tier-tag3 { color: #d3e600; }
+Label.tier-tag3 { color: #d3e600; }
+.choice.split.selected Label.tier-tag4 { color: #ffbf00; }
+Label.tier-tag4 { color: #ffbf00; }
+.choice.split.selected Label.tier-tag5 { color: #e77b13; }
+Label.tier-tag5 { color: #e77b13; }
+.choice.split.selected Label.tier-tag6 { color: #e64000; }
+Label.tier-tag6 { color: #e64000; }
+.choice.split.selected Label.tier-tag7 { color: #ed1900; }
+Label.tier-tag7 { color: #ed1900; }
+.choice.split.selected Label.tier-tag8 { color: #d900ff; }
+Label.tier-tag8 { color: #d900ff; }
+.choice.split.selected Label.tier-tag9 { color: #c4cfdb; }
+Label.tier-tag9 { color: #c4cfdb; }
+Label.number { font-size: 20px; }
+
+.collapsed { visibility: collapse; }
+.status { width: 100%; text-overflow: ellipsis; }

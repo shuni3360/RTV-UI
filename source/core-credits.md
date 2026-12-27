@@ -1,0 +1,1 @@
+Based on FemboyKZ/mm-cs2rockthevote 1.12.1 by jvnipers. Shuni integrated the renderer into the core as a single plugin. Modified for RTV UI only: renderer interface, menu dispatch, failure handling, vote lifecycle and map labels. See core-LICENSE.txt (GPL-3.0), LICENSE and NOTICE.md (AGPL-3.0-or-later), and ../README.md for credits.

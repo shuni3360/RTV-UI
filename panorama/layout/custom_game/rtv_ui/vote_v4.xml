@@ -1,0 +1,50 @@
+<root>
+  <styles>
+    <include src="file://{resources}/styles/custom_game/rtv_ui/vote_v4.css" />
+  </styles>
+  <Panel class="root" hittest="false">
+    <Panel class="vote" hittest="false">
+      <Label id="title" class="title" text="{s:text}" />
+      <Label id="status" class="status" text="{s:text}" />
+      <Panel class="choices" hittest="false">
+        <Panel id="choice1" class="choice split">
+          <Label id="number1" class="number" text="{s:text}" />
+          <Label id="tier1" class="tier-tag" text="{s:text}" />
+          <Label class="map-choice" text="{s:text}" id="choice1Name" />
+          <Label class="count" text="{s:text}" id="choice1Count" />
+        </Panel>
+        <Panel id="choice2" class="choice split">
+          <Label id="number2" class="number" text="{s:text}" />
+          <Label id="tier2" class="tier-tag" text="{s:text}" />
+          <Label class="map-choice" text="{s:text}" id="choice2Name" />
+          <Label class="count" text="{s:text}" id="choice2Count" />
+        </Panel>
+        <Panel id="choice3" class="choice split">
+          <Label id="number3" class="number" text="{s:text}" />
+          <Label id="tier3" class="tier-tag" text="{s:text}" />
+          <Label class="map-choice" text="{s:text}" id="choice3Name" />
+          <Label class="count" text="{s:text}" id="choice3Count" />
+        </Panel>
+        <Panel id="choice4" class="choice split">
+          <Label id="number4" class="number" text="{s:text}" />
+          <Label id="tier4" class="tier-tag" text="{s:text}" />
+          <Label class="map-choice" text="{s:text}" id="choice4Name" />
+          <Label class="count" text="{s:text}" id="choice4Count" />
+        </Panel>
+        <Panel id="choice5" class="choice split">
+          <Label id="number5" class="number" text="{s:text}" />
+          <Label id="tier5" class="tier-tag" text="{s:text}" />
+          <Label class="map-choice" text="{s:text}" id="choice5Name" />
+          <Label class="count" text="{s:text}" id="choice5Count" />
+        </Panel>
+        <Panel id="choice6" class="choice split">
+          <Label id="number6" class="number" text="{s:text}" />
+          <Label id="tier6" class="tier-tag" text="{s:text}" />
+          <Label class="map-choice" text="{s:text}" id="choice6Name" />
+          <Label class="count" text="{s:text}" id="choice6Count" />
+        </Panel>
+      </Panel>
+      <Label id="hint" class="hint" text="{s:text}" />
+    </Panel>
+  </Panel>
+</root>

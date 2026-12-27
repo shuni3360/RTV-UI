@@ -1,0 +1,185 @@
+<root>
+  <styles>
+    <include src="file://{resources}/styles/custom_game/rtv_ui/browser_v4.css" />
+  </styles>
+  <Panel class="root" hittest="false">
+    <Panel id="browser" class="browser collapsed">
+      <Panel class="header">
+        <Panel class="heading">
+          <Label id="browser_title" class="title" text="{s:text}" />
+          <Label class="subtitle" text="{s:text}" id="subtitle" />
+        </Panel>
+        <Button id="close" class="close">
+          <Label class="button-label" text="X" hittest="false" />
+        </Button>
+      </Panel>
+      <Panel class="toolbar">
+        <Button id="mode_nominate" class="tab active">
+          <Label class="button-label" text="{s:text}" hittest="false" id="nominate_label" />
+        </Button>
+        <Button id="mode_map" class="tab collapsed">
+          <Label id="mode_map_label" class="button-label collapsed" text="{s:text}" hittest="false" />
+        </Button>
+        <Button id="expand_all" class="tool">
+          <Label class="button-label" text="{s:text}" hittest="false" id="expand_label" />
+        </Button>
+        <Button id="collapse_all" class="tool">
+          <Label class="button-label" text="{s:text}" hittest="false" id="collapse_label" />
+        </Button>
+      </Panel>
+      <Panel class="search-bar">
+        <Label id="search_summary" class="search-summary" text="{s:text}" />
+        <Button id="clear_search" class="clear-search">
+          <Label class="button-label" text="{s:text}" hittest="false" id="clear_label" />
+        </Button>
+      </Panel>
+      <Panel class="body">
+        <Panel class="map-list">
+          <Label id="empty_results" class="detail collapsed" text="{s:text}" />
+          <Button id="row_0" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_0" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_1" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_1" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_2" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_2" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_3" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_3" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_4" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_4" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_5" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_5" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_6" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_6" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_7" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_7" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_8" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_8" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_9" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_9" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_10" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_10" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_11" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_11" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_12" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_12" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_13" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_13" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_14" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_14" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_15" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_15" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_16" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_16" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_17" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_17" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_18" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_18" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_19" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_19" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_20" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_20" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_21" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_21" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_22" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_22" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_23" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_23" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_24" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_24" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Button id="row_25" class="map collapsed">
+            <Label class="global-text" text="{s:global}" hittest="false" />
+            <Label id="tier_25" class="tier-tag collapsed" text="{s:text}" hittest="false" />
+            <Label class="map-label" text="{s:text}" hittest="false" />
+          </Button>
+        </Panel>
+        <Panel class="sidebar">
+          <Label class="eyebrow" text="{s:text}" id="selected_label" />
+          <Label id="selected_global" class="selected-global" text="GLOBAL" hittest="false" />
+          <Label id="selected_name" class="selection" text="{s:text}" />
+          <Label id="selected_detail" class="detail" text="{s:text}" />
+          <Button id="confirm" class="action">
+            <Label id="action_text" class="button-label" text="{s:text}" hittest="false" />
+          </Button>
+          <Label id="result" class="result" text="{s:text}" />
+          <Label class="detail collapsed" text="Choose a map on the left. Tier headers expand and collapse independently." />
+        </Panel>
+      </Panel>
+      <Label class="footer" text="{s:text}" id="footer" />
+    </Panel>
+  </Panel>
+</root>
